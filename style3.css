@@ -1,0 +1,161 @@
+.leftie{
+    width: 12%;
+}
+.second{
+    width: 50%;
+}
+.third{
+    width: 38%;
+}
+.communities-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  height: 56px;
+  padding: 0 16px;
+
+  background: #000;
+  color: #fff;
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.header-title {
+  font-size: 20px;
+  font-weight: 700;
+}
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+.icon {
+    width: 40px;
+  font-size: 20px;
+  cursor: pointer;
+  opacity: 0.85;
+  padding: 10px;
+  border-radius: 50%;
+  border: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.icon8{
+  width: 40px;
+  font-size: 20px;
+  cursor: pointer;
+  opacity: 0.85;
+  padding: 5px 7px;
+  border-radius: 50%;
+  border: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.icon8 img{
+    width: 32px;
+    height: 32px;
+    color: #fff;
+
+}
+/* .icon img:hover{
+    color: white;
+} */
+.icon:hover {
+    background-color: #031018;
+  
+}
+.icon8:hover {
+    background-color:#031018;
+  
+}
+
+.back-icon {
+  font-size: 22px;
+}
+/* ================================
+   CATEGORY BAR CONTAINER
+================================ */
+.category-bar {
+  display: flex;
+  gap: 12px;
+
+  padding: 12px 16px;
+
+  background: #000;
+
+  overflow-x: auto;
+}
+
+/* Hide scrollbar (optional) */
+.category-bar::-webkit-scrollbar {
+  display: none;
+}
+.category-bar {
+  scrollbar-width: none;
+}
+
+/* ================================
+   CATEGORY PILLS
+================================ */
+.category-pill {
+  padding: 4px 9px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: transparent;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+
+}
+
+/* Hover state */
+.category-pill:hover {
+  background-color: #031018;
+}
+.grey-text{
+  color: grey;
+  font-weight: bold;
+}
+.cominity{
+  display: flex;
+  flex-direction: column;
+ 
+}
+.comunity-header{
+  display: flex;
+  padding-left: 40px;
+  gap: 5px;
+}
+.comunity-header img{
+  width : 21px;
+  height: 21px;
+  margin-top: 13px;
+}
+.comunity-header span{
+  font-size: 16px;
+  margin-top: 12px;
+}
+.comunity-header span:hover{
+  text-decoration: underline;
+  cursor: pointer;
+}
+.post{
+  padding-top: 5px;
+}
+.post:hover{
+  background-color: #080808;
+}
+
+
+

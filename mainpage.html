@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="shortcut icon" href="../images/svgs/favicon.png" type="image/x-icon">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+    <script src="https://kit.fontawesome.com/3b87da2304.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="./style2.css">
+
+</head>
+
+<body>
+    <div class="containerone">
+
+        <div class="leftie">
+            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAAsTAAALEwEAmpwYAAABiklEQVR4nO3Wz0pVURTH8W1GgxApHBQqCGJvEDRKsHFFkwY2kqAm2TM0DsEXcKqNNcigBhE0aiJCUE+gERUFFirSJzYt8Si3e3eXcwzh/kbnrL3+nfVln71T6qmnI8KS9rqTCoWzeBtxr3GmJGgIm20a+IyLBXlOYTliPuB8aeMJNyLwByYq9tWwPy3IMRe+X3CpuHgLFG/y14RtGF87ocBM+OziWupGDqOYrdjvtkOBq9gOn/tdFe8WBcbxKdYepzqkEAUG8S5sz9BfVwNDBShG8TLe1zBQS/F94VYk38pjrtifV5rI2sjNpCakM4qfuNJI8X9AcSE1KZ13xUqjDRSimE5NCiPY+y8o0IfFKHT8KPAoCnzHi3h+lRuL9fw/+NYICtzGrxj/9SO74kHpWdFt8csx7qyHx7orMIaPkXChxfqTFijq2RUYwHokysxPt/BpBoU/V6qVSPIe59r43qwdBeYrXzBR4F8fCgfjy1eqqcKYWi6zCZPYiaB7xV0fRvE3NX9W9HTi9Bvg+tRXAXoHfwAAAABJRU5ErkJggg=="
+                alt="twitterx">
+
+            <img alt="svgImg"
+                src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB2aWV3Qm94PSIwLDAsMjU2LDI1NiIgd2lkdGg9Ijk2cHgiIGhlaWdodD0iOTZweCIgZmlsbC1ydWxlPSJub256ZXJvIj48ZyBmaWxsPSIjZmZmZmZmIiBmaWxsLXJ1bGU9Im5vbnplcm8iIHN0cm9rZT0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWNhcD0iYnV0dCIgc3Ryb2tlLWxpbmVqb2luPSJtaXRlciIgc3Ryb2tlLW1pdGVybGltaXQ9IjEwIiBzdHJva2UtZGFzaGFycmF5PSIiIHN0cm9rZS1kYXNob2Zmc2V0PSIwIiBmb250LWZhbWlseT0ibm9uZSIgZm9udC13ZWlnaHQ9Im5vbmUiIGZvbnQtc2l6ZT0ibm9uZSIgdGV4dC1hbmNob3I9Im5vbmUiIHN0eWxlPSJtaXgtYmxlbmQtbW9kZTogbm9ybWFsIj48ZyB0cmFuc2Zvcm09InNjYWxlKDUuMzMzMzMsNS4zMzMzMykiPjxwYXRoIGQ9Ik0yMy45NTExNyw0Yy0wLjMxOTg0LDAuMDEwOTIgLTAuNjI3ODEsMC4xMjM4NCAtMC44Nzg5MSwwLjMyMjI3bC0xNC4yMTI4OSwxMS4xOTcyN2MtMS44MDM5LDEuNDIxNjMgLTIuODU5MzcsMy41OTM5OCAtMi44NTkzNyw1Ljg5MDYzdjE5LjA4OTg0YzAsMS4zNjM1OSAxLjEzNjQxLDIuNSAyLjUsMi41aDEwYzEuMzYzNTksMCAyLjUsLTEuMTM2NDEgMi41LC0yLjV2LTEwYzAsLTAuMjk1MDQgMC4yMDQ5NiwtMC41IDAuNSwtMC41aDVjMC4yOTUwNCwwIDAuNSwwLjIwNDk2IDAuNSwwLjV2MTBjMCwxLjM2MzU5IDEuMTM2NDEsMi41IDIuNSwyLjVoMTBjMS4zNjM1OSwwIDIuNSwtMS4xMzY0MSAyLjUsLTIuNXYtMTkuMDg5ODRjMCwtMi4yOTY2NSAtMS4wNTU0OCwtNC40Njg5OSAtMi44NTkzNywtNS44OTA2MmwtMTQuMjEyODksLTExLjE5NzI3Yy0wLjI3NzM4LC0wLjIxOTEyIC0wLjYyMzI0LC0wLjMzMzI2IC0wLjk3NjU2LC0wLjMyMjI3ek0yNCw3LjQxMDE2bDEzLjI4NTE2LDEwLjQ2NjhjMS4wODQxLDAuODU0MzcgMS43MTQ4NCwyLjE1Mzg1IDEuNzE0ODQsMy41MzMydjE4LjU4OTg0aC05di05LjVjMCwtMS45MTQ5NSAtMS41ODUwNSwtMy41IC0zLjUsLTMuNWgtNWMtMS45MTQ5NSwwIC0zLjUsMS41ODUwNSAtMy41LDMuNXY5LjVoLTl2LTE4LjU4OTg0YzAsLTEuMzc5MzUgMC42MzA3NCwtMi42Nzg4MyAxLjcxNDg0LC0zLjUzMzJ6Ij48L3BhdGg+PC9nPjwvZz48L3N2Zz4=" />
+
+
+            <img alt="svgImg"
+                src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB2aWV3Qm94PSIwLDAsMjU2LDI1NiIgd2lkdGg9Ijk2cHgiIGhlaWdodD0iOTZweCIgZmlsbC1ydWxlPSJub256ZXJvIj48ZyBmaWxsPSIjZmZmZmZmIiBmaWxsLXJ1bGU9Im5vbnplcm8iIHN0cm9rZT0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWNhcD0iYnV0dCIgc3Ryb2tlLWxpbmVqb2luPSJtaXRlciIgc3Ryb2tlLW1pdGVybGltaXQ9IjEwIiBzdHJva2UtZGFzaGFycmF5PSIiIHN0cm9rZS1kYXNob2Zmc2V0PSIwIiBmb250LWZhbWlseT0ibm9uZSIgZm9udC13ZWlnaHQ9Im5vbmUiIGZvbnQtc2l6ZT0ibm9uZSIgdGV4dC1hbmNob3I9Im5vbmUiIHN0eWxlPSJtaXgtYmxlbmQtbW9kZTogbm9ybWFsIj48ZyB0cmFuc2Zvcm09InNjYWxlKDUuMzMzMzMsNS4zMzMzMykiPjxwYXRoIGQ9Ik0yMC41LDZjLTcuOTkwMzcsMCAtMTQuNSw2LjUwOTY0IC0xNC41LDE0LjVjMCw3Ljk5MDM2IDYuNTA5NjMsMTQuNSAxNC41LDE0LjVjMy40NTYzNiwwIDYuNjMzNzEsLTEuMjIwOTYgOS4xMjg5MSwtMy4yNWw5LjgxMDU1LDkuODEwNTVjMC4zNzYyMywwLjM5MTg1IDAuOTM0OSwwLjU0OTY5IDEuNDYwNTUsMC40MTI2NWMwLjUyNTY1LC0wLjEzNzA0IDAuOTM2MTYsLTAuNTQ3NTQgMS4wNzMxOSwtMS4wNzMxOWMwLjEzNzA0LC0wLjUyNTY1IC0wLjAyMDgsLTEuMDg0MzIgLTAuNDEyNjUsLTEuNDYwNTVsLTkuODEwNTUsLTkuODEwNTVjMi4wMjkwNCwtMi40OTUyIDMuMjUsLTUuNjcyNTUgMy4yNSwtOS4xMjg5MWMwLC03Ljk5MDM2IC02LjUwOTYzLC0xNC41IC0xNC41LC0xNC41ek0yMC41LDljNi4zNjkwNSwwIDExLjUsNS4xMzA5NiAxMS41LDExLjVjMCwzLjEwMjYxIC0xLjIyMzgsNS45MDU3MiAtMy4yMDg5OCw3Ljk3MDdjLTAuMTIyMzcsMC4wODk5NCAtMC4yMzAzNywwLjE5Nzk0IC0wLjMyMDMxLDAuMzIwMzFjLTIuMDY0OTksMS45ODUxOCAtNC44NjgwOSwzLjIwODk4IC03Ljk3MDcsMy4yMDg5OGMtNi4zNjkwNSwwIC0xMS41LC01LjEzMDk2IC0xMS41LC0xMS41YzAsLTYuMzY5MDQgNS4xMzA5NSwtMTEuNSAxMS41LC0xMS41eiI+PC9wYXRoPjwvZz48L2c+PC9zdmc+" />
+
+
+
+            <a href="./communities.html">
+                <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAACXBIWXMAAAsTAAALEwEAmpwYAAACYUlEQVR4nO2Zy24TMRSGo6KygTYISt+APeIpkLi0CYF19zwDiAQk4DkKSx6EW2ADvVBYoUrAok0CEl00H7LkQUfG4/EtCgh/0kgjzfmd8+cc2xOn1SoUCv8XwHngPjAEvutL3Q/UMw/9KvAAeGPo1Zirs07+BjCinkOg49DfBMYO/RjozTL5Y5o5tpnQyU899NPsJnTZ5Tf/DlgDlvSl7reMSqwYetc3bzLyaccQA6o/K94DbUtM2zDRF89Uz4cyyGngrRh4zRHXEXHDGr0vw5wGZPmXHHHLIm5co/dlPA8Dqo0qRokGRjkNqDW7Yt0R1xVxr2v0c2mhgRh4q2YSnwF2RNy9mkXAl37u3VctjRXbesIu66trJH8AnEtYRg/lMpzLRCdgI/tjpVKbU8BG1s2avEhi3aiEyUHDMtvzeBXpziR5kcSK6k81SYGJbo1Xqudl2zS040DoJ/q+n71tCvMGuAq8AI7wZ1+tTAn6iiOtvZKSfAy3E/U2wk0AL4njQqLexvMYA7LsZxP1qfyMMfCbYLGhz0GrGAikGDAoBkIpBgxiElBviY2/g/9mAztCf/FfNPBU6O9E6GNOIvIdsQC3xABfqzfMyAqmsh1j4CSwJwZ5BixEVjCVzWADlqPCykTbEa+OVq5ZKphKL8qATuSxMdg34C5wCTgNnFKTXM0T4AvwGThhqWAsu8BiioEFi4kmNmoqGMoUuB6dvOVI5YPHh34CLjsqGMLDLMmLZBb12c4TfcSoNrsfwEc9aXtmuSMrOAUehSwaMyeggruuw7G5UlPBif7XZ9NWwUKh0HLyC4GqfQvQ/NYrAAAAAElFTkSuQmCC"
+                    alt="group-foreground-selected">
+            </a>
+
+
+            <img alt="svgImg"
+                src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB2aWV3Qm94PSIwLDAsMjU2LDI1NiIgd2lkdGg9IjQ4cHgiIGhlaWdodD0iNDhweCIgZmlsbC1ydWxlPSJub256ZXJvIj48ZyBmaWxsPSIjZmZmZmZmIiBmaWxsLXJ1bGU9Im5vbnplcm8iIHN0cm9rZT0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWNhcD0iYnV0dCIgc3Ryb2tlLWxpbmVqb2luPSJtaXRlciIgc3Ryb2tlLW1pdGVybGltaXQ9IjEwIiBzdHJva2UtZGFzaGFycmF5PSIiIHN0cm9rZS1kYXNob2Zmc2V0PSIwIiBmb250LWZhbWlseT0ibm9uZSIgZm9udC13ZWlnaHQ9Im5vbmUiIGZvbnQtc2l6ZT0ibm9uZSIgdGV4dC1hbmNob3I9Im5vbmUiIHN0eWxlPSJtaXgtYmxlbmQtbW9kZTogbm9ybWFsIj48ZyB0cmFuc2Zvcm09InNjYWxlKDUuMzMzMzMsNS4zMzMzMykiPjxwYXRoIGQ9Ik0xOC41NDIsMzAuNTMybDE1Ljk1NiwtMTEuNzc2YzAuNzgzLC0wLjU3NiAxLjkwMiwtMC4zNTQgMi4yNzQsMC41NDVjMS45NjIsNC43MjggMS4wODQsMTAuNDExIC0yLjgxOSwxNC4zMTVjLTMuOTAzLDMuOTAxIC05LjMzMyw0Ljc1NiAtMTQuMjk5LDIuODA4bC01LjQyMywyLjUxMWM3Ljc3OCw1LjMxNSAxNy4yMjQsNCAyMy4xMjUsLTEuOTAzYzQuNjgyLC00LjY3OSA2LjEzMSwtMTEuMDU4IDQuNzc1LC0xNi44MTJsMC4wMTEsMC4wMTFjLTEuOTY2LC04LjQ1MiAwLjQ4MiwtMTEuODI5IDUuNTAxLC0xOC43MzVjMC4xMTYsLTAuMTY0IDAuMjM3LC0wLjMzIDAuMzU3LC0wLjQ5NmwtNi42MDIsNi41OTl2LTAuMDIybC0yMi44NiwyMi45NThNMTUuMjQ4LDMzLjM5MmMtNS41ODIsLTUuMzI5IC00LjYxOSwtMTMuNTc5IDAuMTQyLC0xOC4zMzljMy41MjEsLTMuNTIyIDkuMjk0LC00Ljk1OCAxNC4zMzEsLTIuODQ3bDUuNDEyLC0yLjQ5N2MtMC45NzQsLTAuNzA0IC0yLjIyNCwtMS40NiAtMy42NTksLTEuOTk0Yy02LjQ3OCwtMi42NjYgLTE0LjIzOCwtMS4zNCAtMTkuNTA1LDMuOTIyYy01LjA2NSw1LjA2NCAtNi42NTksMTIuODUxIC0zLjkyNCwxOS40OTZjMi4wNDQsNC45NjUgLTEuMzA3LDguNDggLTQuNjgyLDEyLjAyM2MtMS4xOTksMS4yNTUgLTIuMzk2LDIuNTE0IC0zLjM2MywzLjg0NGwxNS4yNDEsLTEzLjYwOCI+PC9wYXRoPjwvZz48L2c+PC9zdmc+" />
+
+            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAACXBIWXMAAAsTAAALEwEAmpwYAAADB0lEQVR4nO2ZTWwNURiGR1qJaLlCi5CmEiUWfosiNFZlSSK2DVEabOwIIXYkGj/dEEGE2GjDwqpYCK1E1F8pQtFU/Gz8plQUjxzem8zCnXtmzMwdet/kJDf3fu85z505c853vnGcvP4zAZXAfuAu8EHNfN4HzHKSKmAEcAz4QWaZ344CKSdJAsYAtwT5GdgLVAHD1ap0B/oUcxMY7SRBwGCgTWCdwESP2ArgvmJbgcJ4af8MtUNAT4ESi/gS4Jk8W+OhzAyTAt4LZpEPX7U8b80Ui5bSG6ReIC0BvBfkXRsNnR3EWUGsCuBdI29zNHR2EE8EURHAO1nermjo7CB6BTE0gLdI3t5o6Pz9gaIA3mJ5P0ZDN0Cm0BlBrA7grZO3KRo6O4h1gjgfwHtR3rpo6OwgTJ7zTiDVPnyL5XkDDIuWMjvMNsGY9KDUIr4U6JZnSzyU3kCFSsxQojYpy4P7QLFXgAInCTKpMXBDYH060MxTrmTafOAA8EUx7TZ3KxfPw5EsB5rvwOGcz3svATN1eOlwHSk7dMiZ4WnOa6AKKABmA5tMeqwzbw/wSa1H3zUrpjIRKxAwDtgMPMe/XgO7gfJcgI8FTgDfXECPtArV6gqXmTRbrUzf1SrmscvXDxyPpUoBDAI2utIHs66fBBYE6GshcMq1N5jz8XozRlTwQzRgWueACSH0Ox447eq3KcgByWaut7uu1LJQB3B+jbFcfRtdM9M0zB32jjruAqaE0nHmwtdDjXXPlCvDqLql83azm44MjTbzmKMEb9RiGP6mM7P9G70wK0mopN7jlgMvNfaeoJ3M0TL51XwOnTL7+HO1xPb7LstrZ02nx7sio8wic/XFcN3Xzg2sdBVsw13S/NeOusWywo/xskz1kRJaCNgglku2hukymKpzsZNj8bsAlq6AT7MxNCi40UmIgEYxNdgEX1VwjZMQATViavPzB5Y4CRGwVEytNsE7FWxe2k2NhdBDhgG4LabtNoaU60VcktRp/TpK+cghnZpyrVfAwTjysLzycv5B/QTBTSHWjbsaywAAAABJRU5ErkJggg=="
+                alt="person-male">
+
+
+
+            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAAsTAAALEwEAmpwYAAABoUlEQVR4nO2WQU5CMRCG317duVDBGMEoRzFRXIueAMGFwYu4E+MBiKIrxJtI2OIFFN0okM9M+F/SEJWWBzEm/EmTvr75/5lOO22jaI45AgCsA2XgEWgB72rWbwIlID0LxymgCvQYjwFwA2xMy/kB0JX4B1ADDoEdYEHN+gX9MxvEySd1fqoZoVltenAyQN3JRjnJzAdAHzibgF8RdxCcCYZrHqc92PlIEIZXYDWEeB2nfVLnjtadtKohpdbXZhq75h56WWlZBaV8CGVFXEvq3NG0DWw48TFuyrgwxQCOpdnwMW7LeFvfu8Az0LG+Y+c9rnPC0PIJoCvjJX2bUIyOY+c9blrx4fQvAmh/swSdH1LtNR66BM2/3oSlGZZh0cc4rUPDDo/MFJxvBR1EBuBKEdejhADupXUZQlpzqqGSwPm5NF6AlVBy3rmOKxM6j6/jvVC+ey/EDxK71bKR35rHaTduaRznVwD7us/RZrIdfQTkgEW1nErtFvh00j7ZzEcBLAMXno/Snh6w/g+QwJdSEXgAnoA3Nes39M+v1OaYIxriC7OuqimbQ29jAAAAAElFTkSuQmCC"
+                alt="connection-status-off">
+
+
+
+            <span class="quill-pen">
+                <i class="fa-solid fa-feather"></i>
+            </span>
+            <div class="profile">
+                <img src="./pfp1.jpg" alt="" width="55px">
+            </div>
+        </div>
+
+        <div class="second" style="overflow-y: scroll; ">
+            <div class="butn-wrap">
+                <div class="butn left">For You</div>
+                <div class="butn right">Following</div>
+            </div>
+            <div class="composer">
+                <div class="composer-left">
+                    <img src="./pfp1.jpg" alt="Profile" class="avatar">
+                </div>
+
+                <div class="composer-right">
+                    <textarea placeholder="What’s happening?" rows="2"></textarea>
+
+                    <div class="composer-actions">
+                        <div class="icons">
+                            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAACXBIWXMAAAsTAAALEwEAmpwYAAADEElEQVR4nO1ZPUwUURDeBgga/4IRj3tvj5BrpLGg10TUwlhZWJhYWFgoFjbGysJKwVDQgDuzhKiVxMLOwsTEWJgYE6MYY2IQgaAF5GbuwCCKrpkDvMdyB+wdt7fE/ZKX2+y9/Wa+9zM7b9ayYsSIESPSSA1Qq0J2NPKkBlrUyF5VG+RtTCqgu61uJlWR89rlkxo4V3WnsXhTwFnb4eNlj3wtndeGiISTsQMLWF42SyTIn22gY+3DXr1VZbQPe/W2S50KeaxgnwYCE+XX/DKBOG+FDNulTmMmxgMTmBs2jJH3Q2yaG9sKCnMdWjWCrsSHaghIDdFejdwj61sBLeTXOXB3m5PZE3kB6QczuzXwSIlo867Jnd4VaQEa+M4GIbMn0gIU8vt/YdHhywlnaocC7ipsVB6JtAANPLfCJ87Lveb733YaAua2zwwAd+VnAPnK9pkB5J51Uwbk25EWIFFGos22jUICifcy0gp4VCH9yP8C3ZIQaxVB5ASE6oP+nwXYg7l2jfxIIX2VJtcpzB0K0wer3IeVmzlS9CAEnJP/Ii1AOZmjGnl2nXD5XSOfiKSAJGZPKaB542U1lRzMHJYm14X7NC99IyXAhuxpCYvGM+MKOb2qsgE8aohYSCKdiYQADXxWIf003qhj9iC3+fvJwVwDfSrsCVq03ez5mgpQyOc00i/DqY9JmFGl+qeG5g6aOZEGWlRIF2oiIAl0USP9NpbFB+1Ot2zE29w/e0ADvzVE/JGkLlQBGvmSGDb6vEk4uf2b5bb7eZ9GemWK0EBXQxGggK75ssjXLfeyTeWdj+mlj+tGVQXYwNd9Bl+USsQ2g2Y50AA/K5VWb6kADXTT92Z9XiwFDorE0sHmqY+7u3IBRmFLAfWtNkBPVO9Eo7VFUL0TjcK5aiZMm2UVtoAniqUDCvlxus9rsLYY6T6vQbiL2gT+EphQ6vNrnaeHHY5XZ1UJHY5XJzbWCqD+wGTycUFK28VGJMymkLms8rpAPi7UUoRCZqlSW5VA1MsUSoIW4iemcbFZ9sjHiBEjhhUW/gKdOzamqEGoXwAAAABJRU5ErkJggg=="
+                                alt="picture">
+
+
+
+                            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAAsTAAALEwEAmpwYAAAAuklEQVR4nO3WQQrCMBBA0ZxBKASZ0b3gATyqMwYXuhcv4QG8gSt3ZhrErRLQTdAiGJJK50Ogq8lrSmmN0foastxzrv8FmB9TACqA88wZcNaFBlj2SBKQ/GHiwuzT8WZ5/9OQ/TYZeiwMkFMcNF61CyBp4zWwjLoAJmdA/hyHTtdX+wbXeQLZAZBgigDw+QhgeZl/C8iy8Sskv0nvrCjAutAgyQ5ZblUAww1rf4xQAawA6cdvOdYCaKZQD1S1Euke7rJwAAAAAElFTkSuQmCC"
+                                alt="gif">
+
+
+                            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAACXBIWXMAAAsTAAALEwEAmpwYAAAEx0lEQVR4nO1aa2gdVRDettYHilZRY3LP2Wsf/qiKWqMoiIoi6B9bEX8o+sPXDx+I9dH6orl9BBGhaqE27symwbSiBBREtKB/BIVakQoqVqxWqUqQJjuTm2hNLa7MdoOXvWfv3d2zqVzowPl3duY7Z95z1nGO0f9HlYGJ85xOJYV0v7uFT3c6kRRyX8Wn65xOJI20ViG/4HQqeA38dXUoPHHWhLjeVLcLdJsGelwBbVLInkJ+WQOtV8B3Vn1a5oyE84qBp8PR92WTGhirKKB+hfyNRg7bLzqgkcEFuj4TeKD18p0Ceq1U4D1bx7VG2q6QDmUD3rwU8O4K0q2plwPUH4M/2LVl8uxykNfCuRpopQauFwVu0Mp24dsoRiNtaNjjl4Jdbdx/kgZ+uyzgCvg3hbR6kRecZjKbmVXxJq6wB498hkb6rCUooDGN9KZGekxjcLPr8Q2yKjhxlwJ6XiF/EQFH2qOA7luyKTwhKUcDrUvyTGonN4kgjfxxC+C7JPpkiTDi9GmAtESbpJaQ37UCHwlFfj3FBEjSuhOGc2xlaAP42D822zH2guVG8Mj7qlhf6pRUHug0P0FeU5jxWZt/P0UD72++eRqVMFoS+DVt/GqdBXN6wgD+YAUmriwFPNCqDJHqpWLcR8J5Cvkng0r7ygCvkZ/LFG6B3igkQCHfZIrbXcOjJ1uDB3424ag7jxyIvjcc4quiB3jFYD6rrMEjP9Nwu4cjjcbht4LBRc0ap0OmfNH+AEDfJlT5T3WAzrUE/3QDz1+UH1zTJNdQFMrBcgk6fyQ8Xm4nYT67bcC7wE813Op73V79TNO+qPxuNt07cjfMBmfaVhS81DuxCU5LmdEq8Smf7jUcoJZPoBdca8iIa21CpUL6QXl8efv9fKN1KNUQXG1wptW5wfv0ZHzzby3ZNnZq0ctTyF4uwZKoDBrYkIdH1DMg/6m94NF83wUrDKH0xVwHkGhjcwti5xJNlD9+YS7BjmiAH0rKlgBQoOviqYQJ7ckEHmilVK9FE54CGm7SgBcsz83I1Lx0e4HbUjjSPcrj252iVAvnSrZvygMwpkqpEqWrStuvfb5Me7y4MHjHbP9ZNd9EUus35wKeqg5NnZPcK6lekp8NeCcM5yjkT8oK3xFpoO8MWhi2Apou625THWRVvpjSepxYHi4TfBXrS6U9NWh8qxVjDfyA+QA0mhyF2E32+EeDnEnb4jGKKoaaaK+ts85Q1adlGvnXWdOyRJ2EQ31exohPHF4h9ymkv0zgNfI7ZUw6xLF2NYD/QJp80z4pjaO6B4IVMr1L5efx4riVNN56LGdnKx7ZwUtc/6+MGHJq4XHJPS7QQpnbaOQ/GvxjWiN/qYBHpPzQwIMa6H0F/HM6aJ759sPqEC2wBh/FZKBPY6b9SXVWBoOL4xHi3+1AZV/0qumSio9TjnRkD6aaAtCOUoAD7ZU5qlMWyQOajM6VT7dk20s7ku1nlqWQ94nfFGrY06gH6BJh7GL9qjzfLcTJLgX8iEL+SHJEin1PS18tLy1RMx+WEGUayR3kRVKBljHvlFG869GlLnKvLA3jF/R64XxnNh/ntDxc+Ad6nE6j6hAtUMgbyyoNjir1euF8iTSlOtJR/2GiZvl8c4ycwvQvQZ9+NtkLJ7kAAAAASUVORK5CYII="
+                                alt="grok--v2">
+
+                            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAACXBIWXMAAAsTAAALEwEAmpwYAAACqklEQVR4nO2aO28TQRCAVwgqHg1CCHvWbgCH2gQKQvgjhIbHHwCJV5GWigqwbucqECRQADLpePwBxD8INCYgFLiZOyiAIBntObHX9gVbsnUW6/mk1RY3Wu/Mzu7MrkcpQRAEQRCEIYAgOgNIj8HwGiD9TntDyxBG88pnqkFzFyAHGrm5XQOkmpVTPgIDlHeNoHx0e92lJD8vIVcP3v+8W4d8HAzXuwxhotPKJ8Dwk7byhutZMhr5accItKR8AgyvbSlnVz5LxnqC4wUfe78XTHwUkD8Ms43G1cDw+2ItPjIGA9CvrUEP3PmyJ0tmf7i+1zkHfvaNEdKVPJV35nI5Fw+AgGedH25kewCt5qz86rg8YNkZ9EWWjDb8rHMI0kPlExBG8z17q25X3G4H21ujdFk/iOaUbwBSbTjXo7vK20zQ0L2Byi82dyqf0UE0Z+O8DXWb0aGhkR6VMDk16bkJgiDkQhmTYyXkSyXDV21fDpIZNQ2Ug2RGG36TnXby60IYV5SvFIP4JCDzgNsXAfIJ5RuHH3zdB0ifnIRnI02HDd9upcG04Rhhzd4MlU9o5JvOReebvfu73+2qA3LkeMN15ROA/K6zwnQ+S6Zo6KIj87ZPYLG5oxTGC+nBmVcL4wX7uyMbQCN/b78HBD8OZcqE64WOl3DS991E5ybxIJIaYWQDGE5GNYCdyCQMUMT47Hi3ANKFLBmbDwzaAnYygHwrr5YqP5YtYPiGewj2hrrNEOkegteUd2HQdN4FW2GQVtIwaGhFG/rjKN/wLgy2Q51hGpgIBTyrfKUQxhUw/GqbVPilfflV00AhjCs27ttYa/upUVwQBAGkRIb/9WeklMiAlMiwlMhoKZFhKZFRvWNIiUwsJTL/LSAlMkpKZKpSItNCSmQEQRAEQVAe8RcrGo+Th5BNAgAAAABJRU5ErkJggg=="
+                                alt="list">
+
+
+
+                            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAYAAAAeP4ixAAAACXBIWXMAAAsTAAALEwEAmpwYAAAFaElEQVR4nO1aTYwUVRB+K/gTwVV+1nV33usV3ItgFONNr/6gBv8uClwxeAEJJz3AevP/oOCSrpoNkb3tDZElXkACKCqgXpQF1IMu68LMVM0QVw0kbar79ezEmZ7pmZ6/ECrppHf6vXqv3qufr6pWqRt0ndLweKbXYG6dAX5XI+/XSD9rpFmDPCePvAe/8X4ZI2OXpS/fobqBhj/ybtUuv2KADhmkqwbZq++ROTRpkF9eNeHd0nYBhvZ6txk397pB/iPclEb6xwAf1sg7dJpeGMLC/c4oL3nE9W6WR97lN/mmkXca4CP+nHnBfncwv1V4t0UIDfyUATpfFADoO420aaWbu7NeXkN76a4U0Ksa+VTJLZ0zaX6ytbeA9Mn8DfDpZi6okdca5O+LAgHtEtVVzaQVeKVfTt4u8pcG3qImvAWq2TThLbAqO2eF+aZ/9MrdTeE9tIfuDVXJ9zrp7AOqxZTC3IMGaSpUNdlDIob3jBX6Shh+O+AWlqs2kTPKSzTQcXuAF0QrGraJojoBfdW/b2aRajP175tZZJBOhmrWkM1ooNGiOiEvVR2iwU/zy4paAbSrrskpN/900bDbYBPxbIZ9ByDuP75KIV2wk7aoLiEDtM3eyvlYQdMAbQ/jREtcbKM04i00wD9YYbZVHSvGVAI7nlBdRinMP2Pt9mLVW9HAG0PYobqRPK/HRxSBxmyIHKeBvrASb1JdSgZ5s1WvQ5EByABdE0QaBwAK7A5yD7qogac18jv1QPFG5ztBoPxXUgABnWUDBF4HkvLhOBuRhf+fX8hvcQVJMt8gf+nPcXPPlX8E/sAy2xFrI8DTZRsBno4tSIL5Bukte+jvV/o4GSllzI2Ix0siiIk5XwO9aG35QCVBzslHyeIaVg2gt2MLkmC+gexqC2SnKnykjHwUbBOHmRimbMY31AaNvdH5A25huRXkctnHwBOw15EiQJ00HARuv05w/QpigLLWa3UMsteX8PlB8VJiY+8kmdDYgc5W+EgHg4+551WXUwrpJRt3PqsWEHdGMdBIJ/yUczzT26pNDo9nev1aGdDxmgER+b1qEOVIFAMNfCYEbK1wCsNSgi0CVz4dNc4AHw0Eya2rChorgjFh4PJ94rvDax1wp29vlhDCSwN9HhqxM8YrK40TZxSCxkjNCE9DyphRCw6l6eHQw4ma6T2ZVFIhhIeUm0zAM5Mayz0UNdYAv2aD4WTtxAr5VLWFnbHCKo38m104q4HXNywE8EaNnLPr/lrVa0piZdW76ppBLSsAc7WqFVIwC9oJxWr8Ccflx+MKIKm0Qfq6pNZ7sFZ51Ennnw0r9zVrXMXiA/CZmsUHz+sJMrbAbsKqoHhAOQi5OWnmyGNvca1G/lAD/1IiwCU/I/W8nhjFhx9ljrQfVD3lICko15yglJKNGuQ3NdCfcZs8GmjGIL/Rt3t2cZw1jD1gQbyxK44lBbo5KY6puDTi3eRg4THx7xr5mAgmXtB//Hc+Jumt4+YflbFx2Q4CrdFAf/t7qreVMd8Loam40L5luArCxhJ9nKyIjXSyE0Xsvt2zi8XFJypil5zG2bCtIH+rNpGWwCeQKGlbISQHaEXJ1U5VC1bNokGgNSVrJm/0RLTe5vza64i3UDWbRsTF0vaiYTez9RbVDJWCsni3pjD3vB4/2EEQJ0LDbnoztKz7WtqeDmqxmwV0NsBrqWCnIqrGNrSny24n6FfM/8OAIFLgoxp4xK87QXa1uG2B+/LIuzSNJCmSMcHYoE4Qwg4H81tbegtV8wfkDT7mAroWN6qXnP5VwVgCADsiQCWSwrf/TzV+VKcD0nsUSC6nHtyW//6T5DEyRsa2MtO8QarD9B/i55NoZzNZxwAAAABJRU5ErkJggg=="
+                                alt="happy--v1">
+
+                            <img src="data:image/png;base64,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"
+                                alt="overtime">
+
+
+
+
+
+                            <img src="data:image/png;base64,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"
+                                alt="marker--v1">
+                        </div>
+
+                        <button class="post-btn">Post</button>
+                    </div>
+                </div>
+            </div>
+            <div class="show">
+                Show all 456 Posts
+            </div>
+            <div class="post">
+                <img src="./guyyy.jpg" alt="Profile" class="post-avatar">
+
+                <div class="post-body">
+                    <div class="post-header">
+                        <span class="name">AnimedMerch</span>
+                        <span class="verified">
+                            <img width="16px" height="16px" style="margin-bottom:3px;"
+                                src="https://img.icons8.com/ios-filled/50/228BE6/verified-account.png"
+                                alt="verified-account" />
+                        </span>
+                        <span class="username">AnimedMERCH2 · 13h</span>
+                        <span class="more">
+                            <img style="margin-left: 5px;" src="./Grok2.svg" width="24px" alt="">
+                            <span class="dots">⋯</span>
+                        </span>
+
+                    </div>
+                    <div class="post-text">
+                        <p>Who wins in this duel??</p>
+                    </div>
+
+                    <div class="post-image"
+                        style="background-image: url(./heyyy.jpg);">
+                    </div>
+                    <div class="post-actions">
+                        <span class="comment">
+                            <div class="icon-holder">
+                                <i class="fa-regular fa-comment"></i>
+                            </div>
+                            <small>20K</small>
+                        </span>
+                        <span class="retweet">
+                            <div class="icon-holder">
+                                <i class="fa-solid fa-retweet" style="color:  #00ba7c;"></i>
+                            </div>
+                            <small style="color:  #00ba7c;">456</small>
+                        </span>
+                        <span class="like">
+                            <div class="icon-holder">
+                               <i class="fa-sharp fa-solid fa-heart" style="color:  #f91880;"></i>
+                            </div>
+                            <small style="color: #f91880;">119.4K</small>
+                        </span>
+                        <span class="views">
+                            <div class="icon-holder">
+                                <i class="fa-solid fa-chart-simple"></i>
+                            </div>
+                            <small>6.6M</small>
+                        </span>
+                        <span class="left">
+                            <div class="icon-holder">
+                                <i class="fa-regular fa-bookmark"></i>
+                            </div>
+                            <div class="icon-holder">
+                                <i class="fa-solid fa-arrow-up-from-bracket"></i>
+                            </div>
+                        </span>
+                    </div>
+                </div>
+            </div>
+            <div class="post">
+                <img src="./pfpppp.jpg" alt="Profile" class="post-avatar">
+                <div class="post-body">
+                    <div class="post-header">
+                        <span class="name">BST Baller</span>
+                        <span class="verified">
+                            <img width="16px" height="16px" style="margin-bottom:3px;"
+                                src="https://img.icons8.com/ios-filled/50/228BE6/verified-account.png"
+                                alt="verified-account" />
+                        </span>
+                        <span class="username">@bst-baller · 1h</span>
+                        <span class="more">
+                            <img style="margin-left: 5px;" src="./Grok2.svg" width="24px" alt="">
+                            <span class="dots">⋯</span>
+                        </span>
+                    </div>
+
+                    <div class="post-text">
+                        <p>We have our Winners🥹</p>
+                    </div>
+                    <div class="post-image"
+                        style="background-image: url(./4567.jpg);">
+                    </div>
+                    <div class="post-actions">
+                        <span class="comment">
+                            <div class="icon-holder">
+                                <i class="fa-regular fa-comment"></i>
+                            </div>
+                            <small>34.3K</small>
+                        </span>
+                        <span class="retweet">
+                            <div class="icon-holder">
+                                <i class="fa-solid fa-retweet"></i>
+                            </div>
+                            <small>500</small>
+                        </span>
+                        <span class="like">
+                            <div class="icon-holder">
+                                <i class=" fa-sharp fa-solid fa-heart" style="color: #f91880;"></i>
+                            </div>
+                            <small style="color: #f91880;">2.8K</small>
+                        </span>
+                        <span class="views">
+                            <div class="icon-holder">
+                                <i class="fa-solid fa-chart-simple"></i>
+                            </div>
+                            <small>3M</small>
+                        </span>
+                        <span class="left">
+                            <div class="icon-holder">
+                                <i class="fa-regular fa-bookmark"></i>
+                            </div>
+                            <div class="icon-holder">
+                                <i class="fa-solid fa-arrow-up-from-bracket"></i>
+                            </div>
+                        </span>
+                    </div>
+                </div>
+
+            </div>
+            <div class="post">
+                <img src="./dedre.jpg" alt="Profile" class="post-avatar">
+
+                <div class="post-body">
+                    <div class="post-header">
+                        <span class="name">Dorito</span>
+                        <span class="verified">
+                            <img width="16px" height="16px" style="margin-bottom:3px;"
+                                src="https://img.icons8.com/ios-filled/50/228BE6/verified-account.png"
+                                alt="verified-account" />
+                        </span>
+                        <span class="username">@doritosder · 1h</span>
+                        <span class="more">
+                            <img style="margin-left: 5px;" src="./grooo.svg" width="24px" alt="">
+                            <span class="dots">⋯</span>
+                        </span>
+
+                    </div>
+                    <div class="post-text">
+                        <p>Anime NEWS coming hot</p>
+                    </div>
+
+                    <div class="post-image" style="background-image: url(./deeee.jpg);">
+                    </div>
+                    <div class="post-actions">
+                        <span class="comment">
+                            <div class="icon-holder">
+                                <i class="fa-regular fa-comment"></i>
+                            </div>
+                            <small>8K</small>
+                        </span>
+                        <span class="retweet">
+                            <div class="icon-holder">
+                                <i class="fa-solid fa-retweet"></i>
+                            </div>
+                            <small>700</small>
+                        </span>
+                        <span class="like">
+                            <div class="icon-holder">
+                                <i class="fa-sharp fa-solid fa-heart"></i>
+                            </div>
+                            <small>4.4K</small>
+                        </span>
+                        <span>
+                            <div class="icon-holder">
+                                <i class="fa-solid fa-chart-simple"></i>
+                            </div>
+                            <small>3.1M</small>
+                        </span>
+                        <span class="left">
+                            <div class="icon-holder">
+                                <i class="fa-regular fa-bookmark"></i>
+                            </div>
+                            <div class="icon-holder">
+                                <i class="fa-solid fa-arrow-up-from-bracket"></i>
+                            </div>
+                        </span>
+                    </div>
+                </div>
+            </div>
+            <div class="post">
+                <img src="./reno aizawa.jpg" alt="Profile" class="post-avatar">
+
+                <div class="post-body">
+                    <div class="post-header">
+                        <span class="name">King Losephus</span>
+                        <span class="verified">
+                            <img width="16px" height="16px" style="margin-bottom:3px;"
+                                src="https://img.icons8.com/ios-filled/50/228BE6/verified-account.png"
+                                alt="verified-account" />
+                        </span>
+                        <span class="username">@KingLosephus01 · 30min</span>
+                        <span class="more">
+                            <img style="margin-left: 5px;" src="./Grok2.svg" width="24px" alt="">
+                            <span class="dots">⋯</span>
+                        </span>
+                    </div>
+
+                    <div class="post-text">
+                        <p>Will Nigeria win the AFCON??</p>
+                    </div>
+
+                    <div class="post-actions">
+                        <span class="comment">
+                            <div class="icon-holder">
+                                <i class="fa-regular fa-comment"></i>
+                            </div>
+                            <small>8K</small>
+                        </span>
+                        <span class="retweet">
+                            <div class="icon-holder">
+                                <i class="fa-solid fa-retweet"></i>
+                            </div>
+                            <small>400</small>
+                        </span>
+                        <span class="like">
+                            <div class="icon-holder">
+                                <i class="fa-sharp fa-solid fa-heart"></i>
+                            </div>
+                            <small>4.1K</small>
+                        </span>
+                        <span class="views">
+                            <div class="icon-holder">
+                                <i class="fa-solid fa-chart-simple"></i>
+                            </div>
+                            <small>3M</small>
+                        </span>
+                        <span class="left">
+                            <div class="icon-holder">
+                                <i class="fa-regular fa-bookmark"></i>
+                            </div>
+                            <div class="icon-holder">
+                                <i class="fa-solid fa-arrow-up-from-bracket"></i>
+                            </div>
+                        </span>
+                    </div>
+                </div>
+            </div>
+            <div class="post">
+                <img src="./person-waving-flag-federal-republic-nigeria.jpg" alt="Profile" class="post-avatar">
+                <div class="post-body">
+                    <div class="post-header">
+                        <span class="name">Nigerian Prince</span>
+                        <span class="verified">
+                            <img width="16px" height="16px" style="margin-bottom:3px;"
+                                src="https://img.icons8.com/ios-filled/50/228BE6/verified-account.png"
+                                alt="verified-account" />
+                        </span>
+                        <span class="username">nigerianPrince445 · 18h</span>
+                        <span class="more">
+                            <img style="margin-left: 5px;" src="./Grok2.svg" width="24px" alt="">
+                            <span class="dots">⋯</span>
+                        </span>
+                    </div>
+
+                    <div class="post-text">
+                        <p>NIGERIANS SAY POWER!!!!!!</p>
+                    </div>
+                    <div class="post-video">
+                        <video src="./Video 14-01-2026, 11 48 33.mp4" controls width="400px" height="500px"
+                            class="vidd">
+                            <source src="./Video 14-01-2026, 11 48 33.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="post-actions">
+                        <span class="comment">
+                            <div class="icon-holder">
+                                <i class="fa-regular fa-comment"></i>
+                            </div>
+                            <small>8K</small>
+                        </span>
+                        <span class="retweet">
+                            <div class="icon-holder">
+                                <i class="fa-solid fa-retweet"></i>
+                            </div>
+                            <small>400</small>
+                        </span>
+                        <span class="like">
+                            <div class="icon-holder">
+                                <i class="fa-sharp fa-solid fa-heart"></i>
+                            </div>
+                            <small>5.4K</small>
+                        </span>
+                        <span class="views">
+                            <div class="icon-holder">
+                                <i class="fa-solid fa-chart-simple"></i>
+                            </div>
+                            <small>3.1M</small>
+                        </span>
+                        <span class="left">
+                            <div class="icon-holder">
+                                <i class="fa-regular fa-bookmark"></i>
+                            </div>
+                            <div class="icon-holder">
+                                <i class="fa-solid fa-arrow-up-from-bracket"></i>
+                            </div>
+                        </span>
+                    </div>
+                </div>
+
+            </div>
+            <div class="post">
+                <img src="./kjiki.jpg" alt="Profile" class="post-avatar">
+
+                <div class="post-body">
+                    <div class="post-header">
+                        <span class="name">Gholibah's Couture</span>
+                        <span class="verified">
+                            <img width="16px" height="16px" style="margin-bottom:3px;"
+                                src="https://img.icons8.com/ios-filled/50/228BE6/verified-account.png"
+                                alt="verified-account" />
+                        </span>
+                        <span class="username">@golibah098 · 25min</span>
+                        <span class="more">
+                            <img style="margin-left: 5px;" src="./Grok2.svg" width="24px" alt="">
+                            <span class="dots">⋯</span>
+                        </span>
+
+                    </div>
+                    <div class="post-text">
+                        <p>JOIN OUR REFERRAL CONTEST TODAY!!</p>
+                    </div>
+
+                    <div class="post-image"
+                        style="background-image: url(./oyo.jpg);">
+                    </div>
+                    <div class="post-actions">
+                        <span class="comment">
+                            <div class="icon-holder">
+                                <i class="fa-regular fa-comment"></i>
+                            </div>
+                            <small>8K</small>
+                        </span>
+                        <span class="retweet">
+                            <div class="icon-holder">
+                                <i class="fa-solid fa-retweet"></i>
+                            </div>
+                            <small>400</small>
+                        </span>
+                        <span class="like">
+                            <div class="icon-holder">
+                                <i class="fa-sharp fa-solid fa-heart"></i>
+                            </div>
+                            <small>5.4K</small>
+                        </span>
+                        <span class="views">
+                            <div class="icon-holder">
+                                <i class="fa-solid fa-chart-simple"></i>
+                            </div>
+                            <small>2.1M</small>
+                        </span>
+                        <span class="left">
+                            <div class="icon-holder">
+                                <i class="fa-regular fa-bookmark"></i>
+                            </div>
+                            <div class="icon-holder">
+                                <i class="fa-solid fa-arrow-up-from-bracket"></i>
+                            </div>
+                        </span>
+                    </div>
+                </div>
+            </div>
+            <div class="post">
+                <img src="./KOS.jpg" alt="Profile" class="post-avatar">
+                <div class="post-body">
+                    <div class="post-header">
+                        <span class="name">GeraldHabinson</span>
+                        <span class="verified">
+                            <img width="16px" height="16px" style="margin-bottom:3px;"
+                                src="https://img.icons8.com/ios-filled/50/228BE6/verified-account.png"
+                                alt="verified-account" />
+                        </span>
+                        <span class="username">@GeraldHabib · 8min</span>
+                        <span class="more">
+                            <img style="margin-left: 5px;" src="./Grok2.svg" width="24px" alt="">
+                            <span class="dots">⋯</span>
+                        </span>
+                    </div>
+
+                    <div class="post-text">
+                        <p>Bare minimum</p>
+                    </div>
+                    <div class="post-video">
+                        <video src="./ohoo.mp4" controls width="400px" height="500px"
+                            class="vidd">
+                            <source src="./ohoo.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="post-actions">
+                        <span class="comment">
+                            <div class="icon-holder">
+                                <i class="fa-regular fa-comment"></i>
+                            </div>
+                            <small>7.3K</small>
+                        </span>
+                        <span class="retweet">
+                            <div class="icon-holder">
+                                <i class="fa-solid fa-retweet"></i>
+                            </div>
+                            <small>300</small>
+                        </span>
+                        <span class="like">
+                            <div class="icon-holder">
+                                <i class="fa-sharp fa-solid fa-heart"></i>
+                            </div>
+                            <small>5.5K</small>
+                        </span>
+                        <span class="views">
+                            <div class="icon-holder">
+                                <i class="fa-solid fa-chart-simple"></i>
+                            </div>
+                            <small>3.5M</small>
+                        </span>
+                        <span class="left">
+                            <div class="icon-holder">
+                                <i class="fa-regular fa-bookmark"></i>
+                            </div>
+                            <div class="icon-holder">
+                                <i class="fa-solid fa-arrow-up-from-bracket"></i>
+                            </div>
+                        </span>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="third" style="overflow-y: scroll; height: 100vh;">
+            <div class="search-container">
+                <span class="search-icon">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </span>
+                <input type="text" placeholder="Search" class="search-input" />
+            </div>
+            <div class="premium-card">
+                <h2 class="premium-title">Subscribe to Premium</h2>
+
+                <p class="premium-text">
+                    Subscribe to unlock new features and if eligible, receive a share of revenue.
+                </p>
+
+                <button class="premium-btn">Subscribe</button>
+            </div>
+            <div class="news-panel">
+                <div class="news-panel-header">
+                    <h2>Today’s News</h2>
+                    <span class="news-close">×</span>
+                </div>
+
+
+
+                <div class="news-item">
+                    <h3>Aston villa are understood to be intrested in signing Tammy Abraham from Bestikas .</h3>
+                    <div class="news-meta">
+                        <div class="avatars">
+                            <img src="https://i.pravatar.cc/40?img=11">
+                            <img src="https://i.pravatar.cc/40?img=22">
+                        </div>
+                        <span>20 hours ago · Other · 32.8K posts</span>
+                    </div>
+                </div>
+
+                <div class="news-item">
+                    <h3>The late Nollywood actress, writer, and director, Allwell Ademola, was laid to rest on Friday in Lagos.</h3>
+                    <div class="news-meta">
+                        <div class="avatars">
+                            <img src="https://i.pravatar.cc/40?img=33">
+                            <img src="https://i.pravatar.cc/40?img=44">
+                        </div>
+                        <span>2 hours ago · Other · 3,637 posts</span>
+                    </div>
+                </div>
+
+                <div class="news-item">
+                    <h3>Actress Funke Akindele Advocates Lupus Awareness, Support.</h3>
+                    <div class="news-meta">
+                        <div class="avatars">
+                            <img src="https://i.pravatar.cc/40?img=55">
+                            <img src="https://i.pravatar.cc/40?img=66">
+                        </div>
+                        <span>1 day ago · Other · 2,332 posts</span>
+                    </div>
+                </div>
+
+
+            </div>
+            <div class="trending-panel">
+                <h2 class="trending-title">What’s happening</h2>
+
+                <div class="trend-item">
+                    <div class="trend-text">
+                        <span class="trend-meta">Trending in Nigeria</span>
+                        <strong class="trend-name">Verydarkman</strong>
+                        <span class="trend-posts">3,240 posts</span>
+                    </div>
+                    <span class="trend-more"><i class="fa-solid fa-ellipsis"></i></span>
+                </div>
+
+                <div class="trend-item">
+                    <div class="trend-text">
+                        <span class="trend-meta">Trending in Nigeria</span>
+                        <strong class="trend-name">Tomorrow is Monday</strong>
+                        <span class="trend-posts">6,497 posts</span>
+                    </div>
+                    <span class="trend-more"><i class="fa-solid fa-ellipsis"></i></span>
+                </div>
+
+                <div class="trend-item">
+                    <div class="trend-text">
+                        <span class="trend-meta">Sports · Trending</span>
+                        <strong class="trend-name">Cherki</strong>
+                        <span class="trend-posts">15.1K posts</span>
+                    </div>
+                    <span class="trend-more"><i class="fa-solid fa-ellipsis"></i></span>
+                </div>
+
+                <div class="trend-item">
+                    <div class="trend-text">
+                        <span class="trend-meta">Sports · Trending</span>
+                        <strong class="trend-name">Ruben Amorim</strong>
+                        <span class="trend-posts">30.6K posts</span>
+                    </div>
+                    <span class="trend-more"><i class="fa-solid fa-ellipsis"></i></span>
+                </div>
+
+                <a href="#" class="trend-show-more">Show more</a>
+            </div>
+            <div class="follow-panel">
+                <h2 class="follow-title">Who to follow</h2>
+
+                <div class="follow-item">
+                    <img src="https://res.cloudinary.com/aenetworks/image/upload/c_fill,ar_2,w_3840,h_1920,g_auto/dpr_auto/f_auto/q_auto:eco/v1/donald-trump-gettyimages-687193180?_a=BAVAZGID0" class="follow-avatar" />
+                    <div class="follow-info">
+                        <div class="follow-name">
+                            Donald Trump<span class="verified">✔</span>
+                        </div>
+                        <span class="follow-handle">@donaldtrump</span>
+                    </div>
+                    <button class="follow-btn">Follow</button>
+                </div>
+
+                <div class="follow-item">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/b/be/Cristiano_Ronaldo%2C_2023.jpg" class="follow-avatar" />
+                    <div class="follow-info">
+                        <div class="follow-name">
+                           Ronaldo <span class="verified">✔</span>
+                        </div>
+                        <span class="follow-handle">@ronaldo</span>
+                    </div>
+                    <button class="follow-btn">Follow</button>
+                </div>
+
+                <div class="follow-item">
+                    <img src="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcTxpigd7j7jgeH0gtsQAf9Sn54vTVz0bV3epiWgeowWL7yHrrIX3WGVRTS1boONHX_zsyzb6YIHIH18VWunVxQ9Mk_EKrLa4WRyDftYgrgA30r9Rhq4-2y78LWjj0M5htMK8lwNW1RDV6Fp&s=19" class="follow-avatar" />
+                    <div class="follow-info">
+                        <div class="follow-name">
+                            Barak Obama<span class="verified">✔</span>
+                        </div>
+                        <span class="follow-handle">barak_Obama</span>
+                    </div>
+                    <button class="follow-btn">Follow</button>
+                </div>
+
+                <a href="#" class="follow-show-more">Show more</a>
+            </div>
+            <footer class="app-footer">
+                <a href="#">Terms of Service</a>
+                <span class="divider">|</span>
+
+                <a href="#">Privacy Policy</a>
+                <span class="divider">|</span>
+
+                <a href="#">Cookie Policy</a>
+                <span class="divider">|</span>
+
+                <a href="#">Accessibility</a>
+                <span class="divider">|</span>
+
+                <a href="#">Ads info</a>
+                <span class="divider">|</span>
+
+                <a href="#">More…</a>
+
+                <span class="copyright">© 2026 X Corp.</span>
+            </footer>
+
+
+
+
+
+        </div>
+    </div>
+</body>
+
+</html>
